@@ -1,0 +1,15 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Python toolbox and cache files
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets — NEVER upload
+.env
+
+# Frontend libraries (used from Step 6)
+node_modules/
+
+# Editor and system junk
+.vscode/
+.DS_Store
