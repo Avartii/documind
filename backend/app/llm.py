@@ -53,7 +53,7 @@ def ask_llm(question: str) -> dict:
 
     usage = response.usage
     return {
-        "answer": response.choices[0].message.content,
+        "answer": response.choices[0].message.content or "",
         "model": response.model,
         "input_tokens": usage.prompt_tokens if usage else None,
         "output_tokens": usage.completion_tokens if usage else None,
